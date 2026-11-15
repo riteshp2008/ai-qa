@@ -8,7 +8,7 @@ import { cleanupCancelledPipeline, runTestPipeline } from "@/server/workflows/te
  * Agent stages can run for many minutes. On serverless hosts raise this to
  * the platform maximum, or serve Inngest from a long-running worker.
  */
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 export const { GET, POST, PUT } = serve({
   client: inngest,
